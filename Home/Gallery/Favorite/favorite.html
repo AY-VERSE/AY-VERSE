@@ -8,6 +8,12 @@
 </head>
 <body>
    <div id="gallery" class="gallery-grid"></div>
+   <div id="lightbox" class="lightbox" aria-hidden="true">
+      <span id="lightbox-close" class="lightbox-close" title="close">x</span>
+      <button type="button" id="lightbox-prev" class="lightbox-nav lightbox-prev" title="Previous photo" aria-label="Previous photo"><</button>
+      <img id="lightbox-img" src="" alt="Full view photo">
+      <button type="button" id="lightbox-next" class="lightbox-nav lightbox-next" title="Next photo" aria-label="Next photo">></button>
+   </div>
    <script src="favorite.js"></script>
 </body>
 </html>

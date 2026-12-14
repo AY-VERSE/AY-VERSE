@@ -1,4 +1,5 @@
 const videoGallery = document.getElementById('video-gallery');
+
 const totalVideos = 1;
 
 for (let i = 1; i <= totalVideos; i++) {
