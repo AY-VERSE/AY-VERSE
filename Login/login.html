@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="eng">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>AY Verse...</title>
+     <link rel="stylesheet" type="text/css" href="CSS/login.css">
+     
+</head>
+<body>
+    <main class="login-wrapper">
+        <div class="login-card">
+            <div class="brand-header">
+                <a href="../index.html" class="brand-logo">
+                     <img src="Logo/logo.jpg" alt="AY Verse Logo" class="logo-img">
+                     <div class="brand-text">
+                         <h1>AY Verse</h1>
+                         <p>Private Memories & Gallery</p>
+                     </div>
+                </a>
+            </div>
+            <form id="login-form" class="login-form" novalidate>
+               <div class="form-group">
+                    <label for="username">Username or Email</label>
+                    <input type="text" id="username" name="username" placeholder="Enter your username or email" autocomplete="username" required>
+               </div>
+               <div class="form-group">
+                    <label for="password">Password</label>
+                    <div class="password-field">
+                         <input type="password" id="password" name="password" placeholder="Enter your password" autocomplete="current-password" required>
+                         <button type="button" id="toggle-password" class="toggle-btn" aria-label="Show password">Show</button>
+                    </div>
+               </div>
+               <div class="form-options">
+                    <label class="remember-me">
+                         <input type="checkbox" id="remember" name="remember">
+                         <span>Remember</span>
+                    </label>
+               </div>
+               <p id="error-message" class="error-message" role="alert"></p>
+               <button type="submit" class="login-btn">Sign In</button>
+            </form>
+            <div class="login-footer">
+               <a href="../index.html" class="back-link"> Back to Home</a>
+            </div>
+        </div>
+    </main>
+    <script src="login.js"></script>
+</body>
+</html>
