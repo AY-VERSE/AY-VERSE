@@ -115,9 +115,9 @@
 }
 
 .video-card {
-    broder-radius: 16px;
+    border-radius: 16px;
     overflow: hidden;
-    border-shadow: 0 10px 24px rgba(0, 0, 0, 0.16);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.16);
     background-color: #141210;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
