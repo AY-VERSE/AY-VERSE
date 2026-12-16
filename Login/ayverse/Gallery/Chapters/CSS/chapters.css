@@ -1,3 +1,4 @@
+/*
 .gallery-grid{
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
@@ -19,7 +20,7 @@
     transform: translateY(-5px) scale(1.02);
     box-shadow: 0 14px 28px rgba(0, 0, 0, 0.22);
 }
-//*
+
 .lightbox{
     display:  none;
     position: fixed;
@@ -92,7 +93,7 @@
 .lightbox-next{
     right: 20px;
 }
-*//
+*/
 @media (max-width: 600px){
     .gallery-grid{
         grid-template-columns: repeat(2, 1fr);
@@ -143,4 +144,12 @@
     .video-card{
         border-radius: 12px;
     }
+}
+
+.video-title{
+    margin: 0 0 8px 0;
+    font-size: 14px;
+    font-weight: 600;
+    color: #f3f4f6;
+    line-height: 1.4;
 }
