@@ -219,3 +219,24 @@ header nav ul a.active {
   padding: 8px 16px;
   border-radius: 999px;
 }
+
+.js-reveal {
+    opacity: 0;
+    transform: translateY(16px);
+    transition: opacity 0.45s ease, transform 0.45s ease;
+}
+
+.js-reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.skill-pill.is-selected,
+.tech-tags span.is-active {
+    border-color: #22c55e;
+    color: #22c55e;
+}
+
+.project-card.is-highlighted {
+    border-color: #22c55e;
+}
