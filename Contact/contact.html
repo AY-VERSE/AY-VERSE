@@ -1,33 +1,134 @@
 <!DOCTYPE html>
-<html lang="eng">
+<html lang="en">
 <head>
-     <meta charset="UTF-8">
-     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-     <title>AY Verse...</title>
-     <link rel="stylesheet" type="text/css" href="CSS/contact.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AY Verse</title>
+    <link rel="stylesheet" type="text/css" href="CSS/contact.css">
+    <meta name="theme-color" content="#22c55e">
 </head>
 <body>
-    <div id="main-content">
-      <div class="wrapper">
-         <section id="contact">
-          <h2>contact</h2>
-          <ul id="contact-methods">
-            <li>070-8418-2019</li>
-            <li>aunglinoo840@gmail.com</li>
-            <li>
-              <span>Mon State</span>
-              <span>Kamarmo</span>
-            </li>
-          </ul>
-          <ul id="social-nav">
-            <li class="facebook"><a href="https://www.facebook.com/share/1dDMvwqQKF/?mibextid=wwXlfr">Facebook</a></li>
-            <li class="youtube"><a href="https://www.youtube.com/@aunglinoo1229">Youtube</a></li>
-            <li class="instagram"><a href="https://www.instagram.com/aunglin576?dmpr=eXZwcjk3M2pzaW1z&utm_source=qr">Instagram</a></li>
-            <li class="tiktok"><a href="https://www.tiktok.com/@aunglinoo77">Tiktok</a></li>
-           </ul>
-          <img src="../Home/photo/photo03.jpg" alt="map">
-         </section>
-      </div>
-    </div>
+    <main class="contact-wrapper">
+        <section class="contact-hero fade-in">
+            <p class="subtitle">GET IN TOUCH</p>
+            <h1>Let's <span class="highlight">Connect</span></h1>
+            <p class="intro-text">
+                Follow me on social media or reach out directly via phone, email, and location for projects or inquiries.
+            </p>
+        </section>
+        <section class="social-section fade-in">
+            <h2>Social Media</h2>
+            <p class="section-desc">Connect with AY Verse across platforms.</p>
+
+            <div class="social-grid">
+                <a href="https://www.youtube.com/@aunglinoo1229" target="_blank" rel="noopener noreferrer" class="social-card">
+                    <div class="card-top">
+                        <span class="platform-tag">YouTube</span>
+                        <span class="arrow">↗</span>
+                    </div>
+                    <h3>Videos & Demos</h3>
+                    <p>Project walkthroughs, tutorials, and dev logs.</p>
+                </a>
+
+                <a href="https://www.tiktok.com/@aunglinoo77" target="_blank" rel="noopener noreferrer" class="social-card">
+                    <div class="card-top">
+                        <span class="platform-tag">TikTok</span>
+                        <span class="arrow">↗</span>
+                    </div>
+                    <h3>Short Clips</h3>
+                    <p>Quick UI clips, coding moments, and daily updates.</p>
+                </a>
+
+                <a href="https://www.facebook.com/share/1dDMvwqQKF/?mibextid=wwXlfr" target="_blank" rel="noopener noreferrer" class="social-card">
+                    <div class="card-top">
+                        <span class="platform-tag">Facebook</span>
+                        <span class="arrow">↗</span>
+                    </div>
+                    <h3>Posts & Updates</h3>
+                    <p>Community updates, milestones, and direct messages.</p>
+                </a>
+
+                <a href="https://www.instagram.com/aunglin576?dmpr=eXZwcjk3M2pzaW1z&utm_source=qr" target="_blank" rel="noopener noreferrer" class="social-card">
+                    <div class="card-top">
+                        <span class="platform-tag">Instagram</span>
+                        <span class="arrow">↗</span>
+                    </div>
+                    <h3>Photos & Reels</h3>
+                    <p>Visual highlights, design previews, and reels.</p>
+                </a>
+            </div>
+        </section>
+        <section class="social-section fade-in">
+            <h2>Direct Contact</h2>
+            <p class="section-desc">Phone number, address, and Gmail details.</p>
+
+            <div class="social-grid contact-info-grid">
+                <a href="tel:+817084182019" class="social-card">
+                    <div class="card-top">
+                        <span class="platform-tag">Phone</span>
+                        <span class="arrow">↗</span>
+                    </div>
+                    <h3>+81 70-8418-2019</h3>
+                    <p>Tap to call directly.</p>
+                </a>
+
+                <a href="mailto:aunglinoo840@gmail.com" class="social-card">
+                    <div class="card-top">
+                        <span class="platform-tag">Gmail</span>
+                        <span class="arrow">↗</span>
+                    </div>
+                    <h3>aunglinoo840@gmail.com</h3>
+                    <p>Tap to send an email.</p>
+                </a>
+
+                <div class="social-card static-card">
+                    <div class="card-top">
+                        <span class="platform-tag">Address</span>
+                    </div>
+                    <h3>Kawasaki / Japan</h3>
+                    <p>Available for remote work.</p>
+                </div>
+            </div>
+        </section>
+        <section class="form-section fade-in">
+            <div class="form-card">
+                <div class="form-header">
+                    <div>
+                        <h2>Send a Message</h2>
+                        <p class="section-desc">Leave your name, email, and message below.</p>
+                    </div>
+                    <button type="button" id="copyEmailBtn" class="btn btn-outline" data-email="aunglinoo840@gmail.com">
+                        Copy Gmail
+                    </button>
+                </div>
+
+                <form id="contactForm" novalidate>
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="aunglinoo840@gmail.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary submit-btn">Send Message</button>
+                    <p id="formStatus" class="form-status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© <span id="year"></span> AY Verse. All rights reserved.</p>
+    </footer>
+
+    <script src="contact.js" defer></script>
 </body>
 </html>

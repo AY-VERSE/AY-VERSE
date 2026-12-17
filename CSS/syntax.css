@@ -139,3 +139,18 @@ header nav span{
     object-fit: contain;
     border-radius: 6px;
 }
+@media (max-width: 600px) {
+    .contact-hero h1 {
+        font-size: 1.9rem;
+    }
+    .nav-container {
+        flex-direction: column;
+        gap: 0.8rem;
+    }
+    .nav-links {
+        gap: 1rem;
+    }
+    .form-card {
+        padding: 1.4rem;
+    }
+}
