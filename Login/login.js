@@ -23,7 +23,7 @@ loginForm.addEventListener("submit", async (e) => {
   }
 
   try {
-    const response = await fetch("https://ay-verse-api.onrender.com", {
+    const response = await fetch("https://ay-verse-api.onrender.com/api/login", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
@@ -42,6 +42,6 @@ loginForm.addEventListener("submit", async (e) => {
     }
   } catch {
     errorMessage.textContent =
-      "Unable to connect to local server. Make sure Node.js is running on port 5500.";
+      "Unable to connect to server. Please try again.";
   }
 });
