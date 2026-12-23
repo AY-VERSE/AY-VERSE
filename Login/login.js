@@ -4,37 +4,44 @@ const passwordInput = document.getElementById("password");
 const togglePasswordBtn = document.getElementById("toggle-password");
 const errorMessage = document.getElementById("error-message");
 
-const VALID_USERS = [
-    {username: "Aung Lin Oo", password: "Ay01021998"},
-    {username: "Yu Myat Thwe", password: "Ay26111998"}
-];
-
 togglePasswordBtn.addEventListener("click", () => {
-    const isPassword = passwordInput.type === "password";
-    passwordInput.type = isPassword ? "text" : "password";
-    togglePasswordBtn.textContent = isPassword ? "Hide" : "Show";
+  const isPassword = passwordInput.type === "password";
+  passwordInput.type = isPassword ? "text" : "password";
+  togglePasswordBtn.textContent = isPassword ? "Hide" : "Show";
 });
 
-loginForm.addEventListener("submit", (e) => {
-    e.preventDefault();
-    errorMessage.textContent = "";
+loginForm.addEventListener("submit", async (e) => {
+  e.preventDefault();
+  errorMessage.textContent = "";
 
-    const enteredUser = usernameInput.value.trim();
-    const enteredPass = passwordInput.value;
+  const enteredUser = usernameInput.value.trim();
+  const enteredPass = passwordInput.value;
 
-     if (!enteredUser || !enteredPass) {
-        errorMessage.textContent = "Please enter both username and password.";
-        return;
-    }
+  if (!enteredUser || !enteredPass) {
+    errorMessage.textContent = "Please enter both username and password.";
+    return;
+  }
 
-    const isMatched = VALID_USERS.some(
-        (user) => user.username === enteredUser && user.password === enteredPass
-    );
+  try {
+    const response = await fetch("http://localhost:5500/api/login", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        username: enteredUser,
+        password: enteredPass
+      })
+    });
 
-    if(isMatched) {
-        window.location.href="ayverse/ayverse.html";
+    const data = await response.json();
+
+    if (response.ok && data.ok) {
+      window.location.href = "ayverse/ayverse.html";
     } else {
-        errorMessage.textContent = "Invalid username or password. Please try again.";
+      errorMessage.textContent =
+        data.message || "Invalid username or password. Please try again.";
     }
+  } catch {
+    errorMessage.textContent =
+      "Unable to connect to local server. Make sure Node.js is running on port 5500.";
+  }
 });
-
